@@ -1,0 +1,57 @@
+*{
+    font-family: "Poppins",sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo img{
+    width: 48px;
+
+}
+.chip{
+    width: 44px;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:aquamarine
+
+}
+h5,h6{
+    color: aliceblue;
+    margin-top: 5px;
+}
+.container {
+    background-image: url('bg.png');
+    border-radius: 28px;
+    padding: 20px;
+    width: 380px;
+
+
+  }
+  
+header ,.logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+.container .card-detail{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    align-items: flex-end;
+
+}
+.card-number{
+    font-weight: 400;
+}
+.number{
+    font-size: larger;
+font-weight: 200;
+}
+.name{
+    margin-top: 34px;
+}
